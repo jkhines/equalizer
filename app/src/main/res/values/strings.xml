@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Equalizer Widget</string>
+    <string name="widget_label">Equalizer (6x1)</string>
+    <string name="widget_description">Switch between Balanced, Bass boost, Smooth, Dynamic, Clear, and Custom equalizer modes</string>
+
+    <string name="mode_balanced">Balanced</string>
+    <string name="mode_bass_boost">Bass boost</string>
+    <string name="mode_smooth">Smooth</string>
+    <string name="mode_dynamic">Dynamic</string>
+    <string name="mode_clear">Clear</string>
+    <string name="mode_custom">Custom</string>
+
+    <string name="a11y_balanced_active">Balanced, active</string>
+    <string name="a11y_mode_active">%1$s, active. Tap to disable and return to Balanced</string>
+    <string name="a11y_mode_inactive">%1$s, inactive. Tap to enable</string>
+
+    <string name="error_update_failed">Could not update Samsung Equalizer</string>
+
+    <string name="main_title">Samsung Equalizer</string>
+    <string name="main_subtitle">Tap a mode to enable it, tap again to return to Balanced, or add Equalizer (6x1) from your launcher\'s Widgets menu or the button below.</string>
+    <string name="status_active_format">Active mode: %1$s</string>
+    <string name="status_treble_or_other">Active mode: Other (Treble boost or unavailable)</string>
+    <string name="btn_add_widget">Add 6x1 Widget to Home Screen</string>
+    <string name="btn_open_samsung_eq">Open Samsung Equalizer</string>
+    <string name="pin_widget_unsupported">Long-press your home screen, open Widgets, and add Equalizer (6x1) onto a row.</string>
+    <string name="open_samsung_eq_failed">Samsung SoundAlive Equalizer is not available on this device.</string>
+</resources>

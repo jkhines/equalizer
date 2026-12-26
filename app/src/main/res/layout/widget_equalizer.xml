@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_background"
+    android:baselineAligned="false"
+    android:clipToOutline="true"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="4dp">
+
+    <LinearLayout
+        android:id="@+id/btn_balanced"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/widget_item_inactive_bg"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="2dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="4dp">
+
+        <ImageView
+            android:id="@+id/icon_balanced"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:importantForAccessibility="no"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_eq_balanced" />
+
+        <TextView
+            android:id="@+id/label_balanced"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="2dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:importantForAccessibility="no"
+            android:includeFontPadding="false"
+            android:lineSpacingMultiplier="0.92"
+            android:maxLines="2"
+            android:text="@string/mode_balanced"
+            android:textColor="@color/widget_inactive_fg"
+            android:textSize="10sp" />
+
+        <ImageView
+            android:id="@+id/indicator_balanced"
+            android:layout_width="20dp"
+            android:layout_height="3dp"
+            android:layout_marginTop="2dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/widget_active_indicator"
+            android:visibility="invisible" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/btn_bass_boost"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/widget_item_inactive_bg"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="2dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="4dp">
+
+        <ImageView
+            android:id="@+id/icon_bass_boost"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:importantForAccessibility="no"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_eq_bass_boost" />
+
+        <TextView
+            android:id="@+id/label_bass_boost"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="2dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:importantForAccessibility="no"
+            android:includeFontPadding="false"
+            android:lineSpacingMultiplier="0.92"
+            android:maxLines="2"
+            android:text="@string/mode_bass_boost"
+            android:textColor="@color/widget_inactive_fg"
+            android:textSize="10sp" />
+
+        <ImageView
+            android:id="@+id/indicator_bass_boost"
+            android:layout_width="20dp"
+            android:layout_height="3dp"
+            android:layout_marginTop="2dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/widget_active_indicator"
+            android:visibility="invisible" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/btn_smooth"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/widget_item_inactive_bg"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="2dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="4dp">
+
+        <ImageView
+            android:id="@+id/icon_smooth"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:importantForAccessibility="no"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_eq_smooth" />
+
+        <TextView
+            android:id="@+id/label_smooth"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="2dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:importantForAccessibility="no"
+            android:includeFontPadding="false"
+            android:lineSpacingMultiplier="0.92"
+            android:maxLines="2"
+            android:text="@string/mode_smooth"
+            android:textColor="@color/widget_inactive_fg"
+            android:textSize="10sp" />
+
+        <ImageView
+            android:id="@+id/indicator_smooth"
+            android:layout_width="20dp"
+            android:layout_height="3dp"
+            android:layout_marginTop="2dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/widget_active_indicator"
+            android:visibility="invisible" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/btn_dynamic"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/widget_item_inactive_bg"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="2dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="4dp">
+
+        <ImageView
+            android:id="@+id/icon_dynamic"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:importantForAccessibility="no"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_eq_dynamic" />
+
+        <TextView
+            android:id="@+id/label_dynamic"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="2dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:importantForAccessibility="no"
+            android:includeFontPadding="false"
+            android:lineSpacingMultiplier="0.92"
+            android:maxLines="2"
+            android:text="@string/mode_dynamic"
+            android:textColor="@color/widget_inactive_fg"
+            android:textSize="10sp" />
+
+        <ImageView
+            android:id="@+id/indicator_dynamic"
+            android:layout_width="20dp"
+            android:layout_height="3dp"
+            android:layout_marginTop="2dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/widget_active_indicator"
+            android:visibility="invisible" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/btn_clear"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/widget_item_inactive_bg"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="2dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="4dp">
+
+        <ImageView
+            android:id="@+id/icon_clear"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:importantForAccessibility="no"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_eq_clear" />
+
+        <TextView
+            android:id="@+id/label_clear"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="2dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:importantForAccessibility="no"
+            android:includeFontPadding="false"
+            android:lineSpacingMultiplier="0.92"
+            android:maxLines="2"
+            android:text="@string/mode_clear"
+            android:textColor="@color/widget_inactive_fg"
+            android:textSize="10sp" />
+
+        <ImageView
+            android:id="@+id/indicator_clear"
+            android:layout_width="20dp"
+            android:layout_height="3dp"
+            android:layout_marginTop="2dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/widget_active_indicator"
+            android:visibility="invisible" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/btn_custom"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/widget_item_inactive_bg"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="2dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="4dp">
+
+        <ImageView
+            android:id="@+id/icon_custom"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:importantForAccessibility="no"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_eq_custom" />
+
+        <TextView
+            android:id="@+id/label_custom"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="2dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:importantForAccessibility="no"
+            android:includeFontPadding="false"
+            android:lineSpacingMultiplier="0.92"
+            android:maxLines="2"
+            android:text="@string/mode_custom"
+            android:textColor="@color/widget_inactive_fg"
+            android:textSize="10sp" />
+
+        <ImageView
+            android:id="@+id/indicator_custom"
+            android:layout_width="20dp"
+            android:layout_height="3dp"
+            android:layout_marginTop="2dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/widget_active_indicator"
+            android:visibility="invisible" />
+    </LinearLayout>
+
+</LinearLayout>
